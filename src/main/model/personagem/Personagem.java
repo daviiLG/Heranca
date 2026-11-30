@@ -9,6 +9,10 @@ public class Personagem {
         this.nome = nome;
     }
 
+    public void atacar(){
+        System.out.println(this.nome + " ataca!");
+    }
+
     public void receberDano(int dano) {
         vida = vida - dano;
     }

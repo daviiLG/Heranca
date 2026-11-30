@@ -1,5 +1,4 @@
 package main.model.personagem.concreto;
-
 import main.model.personagem.Personagem;
 
 public class Guerreira extends Personagem {
@@ -18,5 +17,11 @@ public class Guerreira extends Personagem {
         }else{
             return false;
         }
+    }
+
+    @Override
+    public void atacar(){
+        super.atacar();
+        System.out.println("... e ergue o escudo!\n");
     }
 }
